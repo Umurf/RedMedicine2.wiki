@@ -9,12 +9,3 @@
 
 ## 관리자 게시판
 - [관리자페이지.gif](https://github.com/Umurf/Umurf/blob/3239c5f7b41ab5895f350c555618bc862ba179c4/%EA%B4%80%EB%A6%AC%EC%9E%90%ED%8E%98%EC%9D%B4%EC%A7%80.gif)
-<!DOCTYPE html>
-<html>
-<head>
-    <title>관리자 GIF</title>
-</head>
-<body>
-    <img src="[admin.gif](https://github.com/Umurf/Umurf/blob/3239c5f7b41ab5895f350c555618bc862ba179c4/%EA%B4%80%EB%A6%AC%EC%9E%90%ED%8E%98%EC%9D%B4%EC%A7%80.gif)" alt="관리자 GIF">
-</body>
-</html>
