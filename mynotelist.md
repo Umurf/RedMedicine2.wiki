@@ -1,4 +1,4 @@
-# 내글보
+# 내글보기
 
 ## 관련 코드
 - [MyDaybookMapper.xml 코드](https://github.com/Umurf/RedMedicine2/blob/main/src/main/resources/mapper/MyDaybookMapper.xml)
