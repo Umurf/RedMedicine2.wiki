@@ -1,4 +1,4 @@
-# 내글보기
+# 예약
 
 ## 관련 코드
 - [BookingMapper.xml 코드](https://github.com/Umurf/RedMedicine2/blob/main/src/main/resources/mapper/BookingMapper.xml)
@@ -11,5 +11,5 @@
 - [bookingDetails02.js 코드] (https://github.com/Umurf/RedMedicine2/blob/main/src/main/resources/static/js/counselor/book/bookingDetails02.js)
 - [bookingDetails03.js 코드] (https://github.com/Umurf/RedMedicine2/blob/main/src/main/resources/static/js/counselor/book/bookingDetails03.js)
 
-## 내글보기
+## 예약
 - ![image](https://github.com/Umurf/Umurf/blob/a4c5219e6e66469c1ac0698d329b85376a1d1005/%EC%98%88%EC%95%BD.gif)
